@@ -221,7 +221,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font: 400 12px var(--fon
     <div class="wrap" style="margin-top:40px">
       <div class="stats">
         <div class="stat"><b>10</b><span><span class="en">certifications (IBM, PMI)</span><span class="fr">certifications (IBM, PMI)</span></span></div>
-        <div class="stat"><b>6</b><span><span class="en">AI, machine learning &amp; software projects</span><span class="fr">projets IA, ML &amp; logiciels</span></span></div>
+        <div class="stat"><b>7</b><span><span class="en">AI, machine learning &amp; software projects</span><span class="fr">projets IA, ML &amp; logiciels</span></span></div>
         <div class="stat"><b>6</b><span><span class="en">internships since 2021</span><span class="fr">stages depuis 2021</span></span></div>
         <div class="stat"><b>5<sup style="font-size:.5em">th</sup></b><span><span class="en">year of engineering studies</span><span class="fr">année en cycle ingénieur</span></span></div>
       </div>
@@ -264,6 +264,16 @@ footer { padding-block: 40px 56px; color: var(--muted); font: 400 12px var(--fon
       </div>
       <div class="grid">
         <article class="card reveal">
+          <span class="tag"><span class="en">Generative AI · RAG</span><span class="fr">IA générative · RAG</span></span>
+          <h3><span class="en">RAG documentary assistant: cybersecurity</span><span class="fr">Assistant documentaire RAG : cybersécurité</span></h3>
+          <p>
+            <span class="en">Question answering over official cybersecurity guides (ANSSI, cybermalveillance.gouv.fr) that cites its sources down to the page. A full 8-step RAG pipeline, from PDF loading to answer generation, with a double guardrail for out-of-scope questions (similarity threshold and system prompt) and a diagnostic mode showing the retrieved chunks and the prompt.</span>
+            <span class="fr">Question-réponse sur des guides officiels de cybersécurité (ANSSI, cybermalveillance.gouv.fr) qui cite ses sources jusqu'à la page. Pipeline RAG complet en 8 étapes, du chargement des PDF à la génération, avec un double garde-fou pour les questions hors corpus (seuil de similarité et prompt système) et un mode diagnostic qui affiche les chunks récupérés et le prompt.</span>
+          </p>
+          <div class="chips"><span class="chip">PyMuPDF</span><span class="chip">LangChain</span><span class="chip">Sentence Transformers</span><span class="chip">ChromaDB</span><span class="chip">Llama 3.3 · Groq</span><span class="chip">Streamlit</span></div>
+        </article>
+
+        <article class="card reveal">
           <span class="tag"><span class="en">NLP · Legal tech · In progress</span><span class="fr">NLP · Legal tech · En cours</span></span>
           <h3><span class="en">Smart Terms-of-Service reader</span><span class="fr">Lecteur intelligent de CGU</span></h3>
           <p>
@@ -277,10 +287,10 @@ footer { padding-block: 40px 56px; color: var(--muted); font: 400 12px var(--fon
           <span class="tag"><span class="en">Computer vision · Medical imaging · In progress</span><span class="fr">Vision par ordinateur · Imagerie médicale · En cours</span></span>
           <h3><span class="en">Breast lesion detection on MRI</span><span class="fr">Détection des lésions mammaires sur IRM</span></h3>
           <p>
-            <span class="en">Object detection on anonymized breast MRI: building an annotated dataset with bounding boxes in CVAT under a documented annotation protocol, then training and comparing YOLO and Faster R-CNN, analyzing localization errors, and building an interactive demo. Academic prototype, not a diagnostic tool; data kept confidential.</span>
-            <span class="fr">Détection d'objets sur des IRM mammaires anonymisées : construction d'une base annotée par bounding boxes avec CVAT selon un protocole documenté, puis entraînement et comparaison de YOLO et Faster R-CNN, analyse des erreurs de localisation et application de démonstration. Prototype académique, non diagnostique ; données confidentielles.</span>
+            <span class="en">Object detection on anonymized breast MRI. I build the ground truth myself: bounding boxes in CVAT under a documented protocol, YOLO export and a Python quality-control script, with a patient-level train/val/test split to avoid leakage. Then I compare YOLO, Faster R-CNN and an optimized variant (Precision, Recall, IoU, mAP@50, mAP@50:95), analyze false positives and negatives, track experiments, and serve the trained model in an interactive demo. Academic prototype, not a diagnostic tool; data kept confidential.</span>
+            <span class="fr">Détection d'objets sur des IRM mammaires anonymisées. Je construis moi-même la vérité terrain : bounding boxes dans CVAT selon un protocole documenté, export YOLO et script Python de contrôle qualité, avec une séparation train/val/test par patient pour éviter les fuites. Je compare ensuite YOLO, Faster R-CNN et une version optimisée (Precision, Recall, IoU, mAP@50, mAP@50:95), j'analyse les faux positifs et négatifs, je trace les expériences et je sers le modèle entraîné dans une démo interactive. Prototype académique, non diagnostique ; données confidentielles.</span>
           </p>
-          <div class="chips"><span class="chip">YOLO</span><span class="chip">Faster R-CNN</span><span class="chip">CVAT</span><span class="chip">Object detection</span><span class="chip">Python</span></div>
+          <div class="chips"><span class="chip">YOLO</span><span class="chip">Faster R-CNN</span><span class="chip">CVAT</span><span class="chip">mAP</span><span class="chip">MLflow</span><span class="chip">Streamlit</span><span class="chip">Python</span></div>
         </article>
 
         <article class="card reveal">
@@ -345,7 +355,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font: 400 12px var(--fon
       </div>
       <div class="skills">
         <div class="skill reveal"><h3>Data Engineering</h3><div class="chips"><span class="chip">ETL</span><span class="chip">Shell scripting</span><span class="chip">Apache Airflow</span><span class="chip">Apache Kafka</span><span class="chip">Apache Spark</span><span class="chip">SparkML</span><span class="chip">GraphFrames</span></div></div>
-        <div class="skill reveal"><h3>Data Science &amp; AI</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">AI Agents</span><span class="chip">Google Colab</span></div></div>
+        <div class="skill reveal"><h3>Data Science &amp; AI</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">ChromaDB</span><span class="chip">AI Agents</span><span class="chip">Google Colab</span></div></div>
         <div class="skill reveal"><h3><span class="en">Methodologies</span><span class="fr">Méthodologies</span></h3><div class="chips"><span class="chip">Agile / Scrum</span><span class="chip">CRISP-DM</span><span class="chip"><span class="en">Project management</span><span class="fr">Gestion de projet</span></span></div></div>
         <div class="skill reveal"><h3><span class="en">Architecture &amp; back-end</span><span class="fr">Architecture &amp; back-end</span></h3><div class="chips"><span class="chip">Microservices</span><span class="chip">gRPC</span><span class="chip">REST</span><span class="chip">GraphQL</span><span class="chip">Node.js</span><span class="chip">Docker</span></div></div>
         <div class="skill reveal"><h3><span class="en">Databases &amp; BI</span><span class="fr">Bases de données &amp; BI</span></h3><div class="chips"><span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">NoSQL</span><span class="chip">IBM Cognos Analytics</span><span class="chip">Google Looker</span><span class="chip">Streamlit</span></div></div>
